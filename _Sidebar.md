@@ -5,6 +5,6 @@
 * [[SUB (Subreference)]]
 * [[CBK (Callback URL)]]
 
-# bitcoin addresses
-* Where to get
-* Demo mode
+# bitcoin
+* Wallets
+* Tibit demo mode
