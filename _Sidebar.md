@@ -6,7 +6,7 @@
 *
 
 # HTTP API
-## initiator
+## Tib initiator
 [[Standard Initiator Parameters|Initiator Parameters]]
 
 * [[PAD (Payment Address)]]
