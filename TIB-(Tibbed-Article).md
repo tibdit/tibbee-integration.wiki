@@ -1,6 +1,7 @@
 ## Initiator parameter: TIB
+***specifies the url for the content or service being tibbed***
 
-This parameter specifies the url for the content or service being tibbed.  It controls the social snippet (image,title,description) shown to the user when tibbing, and should represent the item they are tibbing.  Normally, it will be the url of the page that the tib button is on.
+It controls the social snippet (image,title,description) shown to the user when tibbing, and should represent the item they are tibbing.  Normally, it will be the url of the page that the tib button is on.
 
 The protocol part of the URL (http/https) should be left out.  The value must be URL-encoded if it contains a querystring, otherwise URL-encoding is optional.
 
