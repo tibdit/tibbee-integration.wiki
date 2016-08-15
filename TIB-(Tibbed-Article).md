@@ -1,4 +1,4 @@
-## TIB (Tibbed Article)
+## Initiator parameter: TIB
 
 This parameter specifies the url for the content or service being tibbed.  It controls the social snippet (image,title,description) shown to the user when tibbing, and should represent the item they are tibbing.  Normally, it will be the url of the page that the tib button is on.
 
