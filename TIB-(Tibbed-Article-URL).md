@@ -5,7 +5,7 @@ It controls the social snippet (image,title,description) shown to the user when 
 
 The protocol part of the URL (http/https) should be left out.  The value must be URL-encoded if it contains a querystring, otherwise URL-encoding is optional.
 
-examples
+#### Examples
 * `mydomain.example.com/interesting/article/12` 
 * `mydomain.example.com%2Finteresting%2Farticle%3Fid%3D12`
 
