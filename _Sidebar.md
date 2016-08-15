@@ -17,8 +17,8 @@
 * [[ASN (Assignee URL)]]
 
 ## HTTP API
-[[Request]]
-[[Response]] 
+* [[Request]]
+* [[Response]] 
 
 ## Callback/Token
 
