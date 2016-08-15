@@ -4,9 +4,9 @@ Tibit's demo mode allows you to experiment with tibbing and tibit integration.
 Demo mode is just like real tibbing, using the same infrastructure and back-end application, except:
 
 * 'DEMO MODE' is dsplayed on pages at tib.me
-* tibs have no real value
-* bundles of tibs can be purchased using magic
-* tib bundles can be deleted (to see the 'buy more' functionality)
+* demo mode tibs have no real value
+* bundles of demo mode tibs can be purchased using magic
+* demo mode tib bundles can be deleted (to see the 'buy more' functionality)
 
 ## Accessing demo mode
 
