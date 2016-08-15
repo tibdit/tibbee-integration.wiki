@@ -1,9 +1,9 @@
 #tib.js
 
 ## Modules
-* Initiator
-* Button
-* Callback
+* [[Initiator]]
+* [[Button]]
+* [[Callback]]
 
 # [[Demo mode]]
 
