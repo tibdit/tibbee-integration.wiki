@@ -1,4 +1,4 @@
-## Initiator:  PAD parameter
+## Initiator parameter: PAD
 *specifies where the value tibs should be sent.*
 
 Currently, only bitcoin addresses are supported.
