@@ -14,11 +14,13 @@ More advanced implementations can implement a custom tib callback page for back-
 
 The CBK parameter must not include any querystring.
 
-e.g.
-```
-CBK=https%3A%2F%2Fmydomain.example.com
-CBK=mydomain.example.com/tibcbk.php
-```
+#### Examples
+
+* `https%3A%2F%2Fmydomain.example.com`
+* `mydomain.example.com/tibcbk.php`
+
+***
 
 ### See also
-[[Initiator parameters]]
+
+* [[Initiator parameters]]
