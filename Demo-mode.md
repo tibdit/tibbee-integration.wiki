@@ -10,7 +10,7 @@ Demo mode is just like real tibbing, using the same infrastructure and back-end 
 
 ## Accessing demo mode
 
-Demo mode is triggered by any tib initiator that specifies a bitcoin testnet payment address.  
+Demo mode is triggered by any [[tib initiator]] that specifies a bitcoin testnet payment address.  
 
 Any tibit user can access demo mode by clicking on an appropriately configured tib initiator (e.g. a tib button).
 
