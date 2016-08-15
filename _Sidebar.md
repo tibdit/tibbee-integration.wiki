@@ -1,7 +1,7 @@
 #tib.js
 
-[[Introduction]]
-[[Getting started]]
+* [[Introduction]]
+* [[Getting started]]
 
 #### Modules
 * [[Initiator]]
