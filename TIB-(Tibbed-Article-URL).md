@@ -9,6 +9,8 @@ The protocol part of the URL (http/https) should be left out.  The value must be
 * `mydomain.example.com/interesting/article/12` 
 * `mydomain.example.com%2Finteresting%2Farticle%3Fid%3D12`
 
+***
 
 ### See also
+
 [[Initiator Parameters]]
