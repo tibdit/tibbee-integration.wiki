@@ -10,6 +10,12 @@ No registration of website or API key etc is required.
 
 # Parameters
 
+## Standard parameters
+
+[[PAD (Payment Address)]]
+[[TIB (Tibbed article URL)]]
+[[SUB (Subreference)]]
+[[CBK (Callback URL)]]
 
 
 
