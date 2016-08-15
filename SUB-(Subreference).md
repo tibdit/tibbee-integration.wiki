@@ -1,5 +1,5 @@
 ## Initiator parameter: SUB
-*** identifies the item tibbed for counters and persistence ***
+***identifies the item tibbed for counters and persistence***
 
 This parameter is used with the PAD to provide a count of the tibs for a specific item or button.  It should contain a string composed of URL-Unreserved characters that uniquely identifies your content item.
 
