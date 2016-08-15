@@ -1,3 +1,5 @@
+[[Test|PAD (Payment address)#see-also]]
+
 When the initiator includes a CBK parameter, the tibit window is redirected to the provided callback address once the user confirms the tib.  A proof-of-tib token is provided in the callback querystring.
 
 There are three main methods for handling these callbacks.
