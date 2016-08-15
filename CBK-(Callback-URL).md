@@ -1,4 +1,5 @@
-## CBK (Callback URL)
+## Initiator parameter: CBK
+***destination for browser redirect with tib token***
 
 If a callback is specified, when a user confirms the tib, the tibit window will be redirected to this URL with a proof-of-tib token.
 
