@@ -8,7 +8,7 @@ The URL-Unreserved characters you can use are:
 * the decimal digits (0→9)
 * hyphen (-), period (.), underscore (_), and tilde (~).
 
-A SUB must always be specified if users may tib different item on your site. 
+A SUB must always be specified if users may tib different items on your site. 
 
 #### examples
 * `BLOG-ARTICLE-12`
