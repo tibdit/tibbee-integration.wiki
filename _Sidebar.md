@@ -1,6 +1,8 @@
 #tib.js
 
-## Modules
+[[Introduction]]
+
+#### Modules
 * [[Initiator]]
 * [[Button]]
 * [[Callback]]
