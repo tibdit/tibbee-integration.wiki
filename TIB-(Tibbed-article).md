@@ -9,3 +9,6 @@ e.g.
 TIB=mydomain.example.com/interesting/article/12
 TIB=mydomain.example.com%2Finteresting%2Farticle%3Fid%3D12
 ```
+
+### See also
+[[Initiator Parameters]]
