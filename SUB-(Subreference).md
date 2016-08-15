@@ -10,10 +10,11 @@ The URL-Unreserved characters you can use are:
 
 A SUB must always be specified if users may tib different item on your site. 
 
-e.g.
-```
-SUB=BLOG-ARTICLE-12
-```
+#### examples
+`BLOG-ARTICLE-12`
+`post-id-12345`
+`Homepage`
+`WP-WIDGET`
 
 ### See also
 [[Initiator parameters]]
