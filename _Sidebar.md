@@ -5,7 +5,6 @@
 ## bitcoin
 *
 
-# HTTP API
 ## Tib initiator
 [[Standard Initiator Parameters|Initiator Parameters]]
 
@@ -17,7 +16,9 @@
 [[Advanced Initiators]]
 * [[ASN (Assignee URL)]]
 
- 
+## HTTP API
+[[Request]]
+[[Response]] 
 
 ## Callback/Token
 
