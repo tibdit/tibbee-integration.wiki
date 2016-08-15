@@ -1,10 +1,8 @@
-[[Test|PAD (Payment address)#see-also]]
+If an initiator provides a CBK parameter, the tibit window is directed to the provided url, once the user confirms the tib.  A proof-of-tib token is provided in the callback querystring.
 
-When the initiator includes a CBK parameter, the tibit window is redirected to the provided callback address once the user confirms the tib.  A proof-of-tib token is provided in the callback querystring.
+There are several options for handling the callback.
 
-There are three main methods for handling these callbacks.
-
-### simple client-side only implementations
+### simple client-side only
 
 * uses browser javascript in the opener window only
 * does not require a specific callback url.
@@ -13,14 +11,17 @@ The callback is to the site home page (or any other existing page) at the [same 
 
 The main window polls the tibit window to extract the token, and closes the tibit window once the token is retreived.
  
- e.g. `https://mydomain.example.com/`
+e.g. 
+```uri
+CBK=https://mydomain.example.com/
+```
 
-### More advanced client-side processing of the token
+### More advanced client-side processing
 
 * uses browser javascript only
-* requires a callback html page with custom javascript.
+* requires a callback html page with custom javascript
 
- The callback window script processes the received token, and notifies the main window once retrieved, for example using [postMessage](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) or [localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) events.  Alternately the callback window script may use AJAX/REST to communicate with your back-end service.
+The callback window script processes the received token, and notifies the main window once retrieved, for example using [postMessage](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) or [localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) events.  Alternately the callback window script may use AJAX/REST to communicate with your back-end service.
 
  Depending on how messages are passed, the callback window may need to have the [same origin](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) as the main window
 
