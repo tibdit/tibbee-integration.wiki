@@ -1,4 +1,5 @@
-The tib initiator PAD parameter specifies where the value tibs should be sent.
+## Initiator:  PAD parameter
+*specifies where the value tibs should be sent.*
 
 Currently, only bitcoin addresses are supported.
 
@@ -15,3 +16,6 @@ e.g.
 ```
 PAD=mytibs9YhLYtrVhQkmTdbDS51H54WyrxTx
 ```
+
+### See Also
+[[Initiator parameters]]
