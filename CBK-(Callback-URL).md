@@ -8,11 +8,11 @@ The callback can be used for purposes such as:
 * displaying a thank you message
 * granting the user access to paid content
 
-In simple implementations, no particular callback page needs to be created.  
+In simple implementations, no particular callback page needs to be created, but the callback must have the [same origin](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) (protocol and hostname) as the main page.
 
-More advanced implementations can implement a custom tib callback page for back-end processing of the tib-token.   
+More advanced implementations can implement a custom tib callback page for back-end processing of the tib-token, and in these cases same-origin may not be necessary.   
 
-The CBK parameter must not include any querystring.
+The CBK parameter must not include any [query string](https://en.wikipedia.org/wiki/Query_string).
 
 #### Examples
 
