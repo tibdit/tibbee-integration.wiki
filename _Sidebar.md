@@ -1,5 +1,10 @@
 #tib.js
 
+## Modules
+* Initiator
+* Button
+* Callback
+
 # [[Demo mode]]
 
 ## bitcoin
