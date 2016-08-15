@@ -10,7 +10,10 @@ Generally, the PAD is required.  The only exceptions are
 * If site-wide tib settings have already been [[configured|.tibbable]] for your domain,
 * If a [[custom tib.me URL|Custom initiator URLs]] is used.
 
-e.g. `mytibs9YhLYtrVhQkmTdbDS51H54WyrxTx`
+#### examples
+* `mytibs9YhLYtrVhQkmTdbDS51H54WyrxTx`
+* `1Exam1z1ioN4oykh9ASM31MEcNtx5nCQKd`
+
 
 
 ***
