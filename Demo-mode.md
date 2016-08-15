@@ -23,7 +23,7 @@ For example:
 * n1fgif1go2fjnqZRHExMJPTbWXyuCUGaDi is a testnet address
 * 12nokFmwKBaTEkGf5yfwQcj6mxQWjEkgmv is a real bitcoin address
 
-## Get a bitcoin address for demo mode
+### Get an address
 
 You can get a plain testnet bitcoin address easily from [bitaddress.org](https://www.bitaddress.org/bitaddress.org-v1.9-SHA1-a487b495d710d6f617d688e5f758e40c8b6c510e.html?testnet=true "testnet bitcoin address generator").
 
