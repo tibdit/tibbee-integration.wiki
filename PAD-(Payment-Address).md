@@ -10,14 +10,13 @@ Generally, the PAD is required.  The only exceptions are
 * If site-wide tib settings have already been [[configured|.tibbable]] for your domain,
 * If a [[custom tib.me URL|Custom initiator URLs]] is used.
 
-e.g.
-```
-PAD=mytibs9YhLYtrVhQkmTdbDS51H54WyrxTx
-```
+e.g. `PAD=mytibs9YhLYtrVhQkmTdbDS51H54WyrxTx`
+
+
+***
 
 ### See Also
 
-> 
- [[Other initiator parameters|initiator parameters]]
- [[Getting a bitcoin address|bitcoin]] for suggestions on bitcoin wallet providers
- [[Demo mode|demo mode]]
+* [[Other initiator parameters|initiator parameters]]
+* [[Getting a bitcoin address|bitcoin]] for suggestions on bitcoin wallet providers
+* [[Demo mode|demo mode]]
