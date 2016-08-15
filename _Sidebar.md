@@ -4,7 +4,7 @@
 * [[TIB (Tibbed article)]]
 * [[SUB (Subreference)]]
 * [[CBK (Callback URL)]]
+[[Demo mode]]
 
 # bitcoin
-* Wallets
-* Tibit demo mode
+* 
