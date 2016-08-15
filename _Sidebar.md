@@ -7,11 +7,13 @@
 
 # HTTP API
 ## initiator
-[[Initiator Parameters]]
+[[Standard Initiator Parameters|Initiator Parameters]]
 * [[PAD (Payment Address)]]
 * [[TIB (Tibbed article)]]
 * [[SUB (Subreference)]]
 * [[CBK (Callback URL)]]
+[[Advanced Initiators]]
+* [[ASN (Assignee URL)]]
 
  
 
