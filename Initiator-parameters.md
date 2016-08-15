@@ -14,21 +14,7 @@ No registration of website or API key etc is required.
 
 
 
-## SUB (Subreference)
 
-This parameter is used with the PAD to provide a count of the tibs for a specific item or button.  It should contain a string composed of URL-Unreserved characters that uniquely identifies your content item.
-
-The URL-Unreserved characters you can use are:
-* uppercase and lowercase roman letters (A→Z, a→z)
-* the decimal digits (0→9)
-* hyphen (-), period (.), underscore (_), and tilde (~).
-
-A SUB must always be specified if users may tib different item on your site. 
-
-e.g.
-```
-SUB=BLOG-ARTICLE-12
-```
 
 ## CBK (Callback URL)
 
