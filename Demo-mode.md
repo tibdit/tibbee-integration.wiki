@@ -5,7 +5,7 @@ Tibit's demo mode allows you to experiment with tibbing and tibit integration.
 * 'DEMO MODE' is dsplayed on pages at tib.me
 * tibs have no real value
 * bundles of tibs can be purchased using magic
-* it is possible to remove purchased tib bundles (to see the 'buy more' functionality)
+* tib bundles can be deleted (to see the 'buy more' functionality)
 
 In all other respects, demo mode is just like real tibbing, using the same backend application.
 
@@ -14,6 +14,8 @@ In all other respects, demo mode is just like real tibbing, using the same backe
 Demo mode is triggered by any tib initiator that specifies a bitcoin testnet payment address.  
 
 Any tibit user can access demo mode by clicking on an appropriately configured tib initiator (e.g. a tib button).
+
+eg: button
 
 ## Bitcoin testnet
 
