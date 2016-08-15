@@ -1,3 +1,5 @@
+
+
 # initiator
 [[Initiator Parameters]]
 * [[PAD (Payment Address)]]
@@ -9,3 +11,12 @@
 
 # bitcoin
 * 
+
+#Callback/Token
+[[Token Parameters]]
+
+* [[ISS (Token issue time)]]
+* [[SEN (Token resend time)]]
+* [[INI (Initiator hash)]]
+
+[[Token signature]]
