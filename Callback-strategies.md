@@ -2,52 +2,84 @@ If an initiator provides a CBK parameter, the tibit window is directed to the pr
 
 There are several options for handling the callback.
 
-### simple client-side only
+## simple client-side only
+
+#### overview
 
 * uses browser javascript in the opener window only
 * does not require a specific callback url.
 
+#### steps
+
+Script in the main window
+
+1. polls the tibit window several times per second
+1  extracts the token once it is available
+1. closes the tibit window once the token is retrieved.
+1. persists the tib if required (e.g. in localStorage)
+1. performs any needed DOM updates to visually acknowledge or respond to the tib 
+
+#### url
+
 The callback is to the site home page (or any other existing page) at the [same origin](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) as the main window
 
-The main window polls the tibit window to extract the token, and closes the tibit window once the token is retreived.
- 
-e.g. 
-```uri
-CBK=https://mydomain.example.com/
-```
+e.g. `CBK=https://mydomain.example.com/`
 
-### More advanced client-side processing
+## More advanced client-side processing
+
+#### overview
 
 * uses browser javascript only
-* requires a callback html page with custom javascript
+* requires a special callback page with custom javascript
 
-The callback window script processes the received token, and notifies the main window once retrieved, for example using [postMessage](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) or [localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) events.  Alternately the callback window script may use AJAX/REST to communicate with your back-end service.
+#### steps
 
- Depending on how messages are passed, the callback window may need to have the [same origin](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) as the main window
+Script in the callback page
 
-  e.g. `https://mydomain.example.com/tibcbk.html`
+1. processes the received token
+1. notifies the main window.
+ For example using [postMessage](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) or [localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) events.  
+1. the callback window script may also use AJAX/REST to communicate with your back-end service.
+1. closes the current window
 
-### Advanced server-side token processing
+Script in the main window
 
- A custom callback page, that processes the token, and updates the main window via your server
+1. receives events from the callback page
+1. performs any needed DOM updates to visually acknowledge or respond to the tib 
 
- e.g. `mydomain.example.com/tibcbk.php`
+#### url
+
+Depending on how messages are passed between windows, the callback window may need to have the [same origin](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) as the main window.  For example if localStorage is used to persist the tib and communicate with the main window.
+
+e.g. `CBK=https://mydomain.example.com/tibcbk.html`
+
+## Advanced server-side token processing
+
+#### overview
+
+* uses server-side scripting to process the token
+* requires a special callback page
+
+#### steps
+
+The server
+
+1. processes the received token
+1. persists the record of the tib in the server data store
+1. notifies the main window of the received tib
+1. includes javascript that immediatly closes the tibit window in the callback page
+
+The main window
+
+1. receives events from the server
+1. performs any needed DOM updates to visually acknowledge the tib
+
+#### url
+
+The url does not need to follow same-origin policy.
+
+ e.g. `CBK=mydomain.example.com/tibcbk.php`
 
 
-1. Using a pre-existing page
- * The CBK parameter is set to the root page at the same origin as the main window.
- * Initiating the tib causes the main window to open the tibit window
- * The main window polls the tibit window several times per second.
- * When the tibit window is redirected to the callback address, the opener window 
-  * extracts the tib token, 
-  * closes the tibit window,
-  * performs any other tasks like updating main window content, setting localStorage, granting access.
 
-2. Using a custom callback page
- * The CBK parameter is set to a page created to handle tib callbacks
- * The main window listens for events (eg localStorage)
- * Initiating the tib causes the main window to open the tibit window
- * When the tibit window is redirected to the callback address, the code at the callback address
-  * extracts the tib token, 
-  * closes the current window,
-  * records the tib in a manner to trigger the main window to update
+
