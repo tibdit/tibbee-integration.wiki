@@ -16,6 +16,9 @@ PAD=mytibs9YhLYtrVhQkmTdbDS51H54WyrxTx
 ```
 
 ### See Also
+
 [[Other initiator parameters|initiator parameters]]
+
 [[Getting a bitcoin address|bitcoin]] for suggestions on bitcoin wallet providers
+
 [[Demo mode|demo mode]]
