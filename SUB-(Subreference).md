@@ -16,5 +16,7 @@ A SUB must always be specified if users may tib different items on your site.
 * `Homepage`
 * `WP-WIDGET`
 
+***
+
 ### See also
 [[Initiator parameters]]
