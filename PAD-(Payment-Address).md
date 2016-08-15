@@ -3,9 +3,7 @@
 
 Currently, only bitcoin addresses are supported.
 
-If an initiator PAD is a testnet bitcoin address, rather than a real bitcoin address, then tib.me will open in [[demo mode|Demo mode]].
-
-See [[demo mode|Demo mode]] to generate a bitcoin address for testing and experimentation.  See [getting a bitcoin address|bitcoin]] for suggestions on bitcoin wallet providers.
+If PAD is a [[testnet bitcoin address]] then tib.me will open in [[demo mode|Demo mode]].
 
 Generally, the PAD is required.  The only exceptions are
 * If tibs are being assigned for [[payment to a third party|Assignees]],
@@ -18,4 +16,6 @@ PAD=mytibs9YhLYtrVhQkmTdbDS51H54WyrxTx
 ```
 
 ### See Also
-[[Initiator parameters]]
+[[Other initiator parameters|initiator parameters]]
+[[Getting a bitcoin address|bitcoin]] for suggestions on bitcoin wallet providers
+[[Demo mode|demo mode]]
