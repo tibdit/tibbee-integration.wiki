@@ -9,8 +9,8 @@
 ## Tib initiator
 [[Standard Initiator Parameters|Initiator Parameters]]
 
-* [[PAD (Payment Address)]]
-* [[TIB (Tibbed article)]]
+* [[PAD (Payment address)]]
+* [[TIB (Tibbed article URL)]]
 * [[SUB (Subreference)]]
 * [[CBK (Callback URL)]]
 
