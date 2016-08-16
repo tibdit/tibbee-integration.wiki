@@ -23,6 +23,7 @@
 
 [[Advanced Initiators]]
 * [[ASN (Assignee URL)]]
+* [[FLG (Initiator control flags)]]
 
 ## HTTP API
 * [[Request]]
