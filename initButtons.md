@@ -1,0 +1,1 @@
+# tib.js Buttons method initButtons
