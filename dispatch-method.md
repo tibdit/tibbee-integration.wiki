@@ -1,0 +1,1 @@
+# tib.js method initiator.dispatch
